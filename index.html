@@ -301,10 +301,9 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
   <section id="publications" class="view panel pubs">
     <span class="caption">Publications</span>
     <div class="panel-body">
-      <p class="note">Publications from 2015 onwards. Earlier work is listed on <a href="https://unito.academia.edu/GiacomoPezzano" target="_blank" rel="noopener">Academia.edu</a>.</p>
+      <p class="note">Publications from 2015 onwards. Papers can be read and downloaded on <a href="https://unito.academia.edu/GiacomoPezzano" target="_blank" rel="noopener">Academia.edu</a>.</p>
       <div id="pub-list"><p>Loading publications…</p></div>
 
-      <p class="more">Full list, with papers to download, on <a href="https://unito.academia.edu/GiacomoPezzano" target="_blank" rel="noopener">Academia.edu</a>.</p>
     </div>
   </section>
 
@@ -411,7 +410,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
     fetch(file,{cache:"no-cache"})
       .then(function(r){if(!r.ok) throw new Error(r.status); return r.text();})
       .then(function(t){box.innerHTML=render(t);})
-      .catch(function(){box.innerHTML='<p>The '+what+' could not be loaded right now. The full record is on <a href="https://unito.academia.edu/GiacomoPezzano" target="_blank" rel="noopener">Academia.edu</a>.</p>';});
+      .catch(function(){box.innerHTML='<p>The '+what+' could not be loaded right now. Papers can be read and downloaded on <a href="https://unito.academia.edu/GiacomoPezzano" target="_blank" rel="noopener">Academia.edu</a>.</p>';});
   }
   load("publications.txt","pub-list","publication list");
   load("talks.txt","talk-list","list of talks");
