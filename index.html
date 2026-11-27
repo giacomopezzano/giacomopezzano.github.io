@@ -98,10 +98,8 @@ nav a:hover{background:var(--yellow)}
 .small-balloon{font-size:1.1rem;padding:18px 26px}
 
 /* about */
-.about .panel-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:28px}
+.about .panel-body{display:block}
 .about p{margin:0 0 1em;max-width:62ch}
-.facts{list-style:none;margin:0;padding:0;border-left:var(--border);padding-left:20px;font-size:.95rem;display:grid;gap:12px;align-content:start}
-.facts b{display:block;font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.05em;font-size:.85rem;color:var(--muted)}
 
 /* research */
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
@@ -148,9 +146,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
 
 @media (max-width:820px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .about .panel-body{grid-template-columns:1fr}
-  .facts{border-left:0;padding-left:0;border-top:var(--border);padding-top:16px}
-}
+  }
 @media (max-width:640px){
   body{font-size:1rem}
   .mast{grid-template-columns:1fr}
@@ -210,16 +206,8 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
       <div>
         <p>Giacomo Pezzano is Senior Assistant Professor of Theoretical Philosophy at the Department of Philosophy and Education Sciences of the University of Turin.</p>
         <p>He works on media philosophy and philosophy of technology, with a particular interest in how multimodal media reshape cognitive practices and interpretive frameworks, inside and outside academic philosophy. He has written on visual thinking in comics, videos and video games, on the media of philosophy, and on AI-mediated writing.</p>
-        <p>He has been principal investigator of two research projects on multimodal philosophical practices, carried out with graphic artists and designers. His first graphic essay, the philosophical comic <cite>The Media of Thought</cite>, has been accepted by Bloomsbury.</p>
+        <p>He has been principal investigator of two research projects on multimodal philosophical practices, carried out with graphic artists and designers. His first graphic essay, the philosophical comic <cite>Creating Concepts</cite>, has been accepted by Bloomsbury.</p>
       </div>
-      <ul class="facts">
-        <li><b>Position</b>Senior Assistant Professor (tenure track), Theoretical Philosophy</li>
-        <li><b>Teaching</b>Hermeneutics · Theoretical Philosophy · Visual Arts and Media Culture (University of Turin) · Digital Technologies (Pontifical University Antonianum)</li>
-        <li><b>Education</b>PhD in Philosophy, Northwestern Italy Philosophy PhD Program (2019)</li>
-        <li><b>Habilitation</b>Associate Professor, Theoretical Philosophy (ASN 11/C1, 2023)</li>
-        <li><b>Editorial boards</b><cite>Trópos</cite> · <cite>Thaumazein</cite> · <cite>Lessico di etica pubblica</cite></li>
-        <li><b>Centres and societies</b>EraTo · ART · Life Laboratory · Scienza Nuova · CGL · SPM · SPT · SIFM · SiFiT</li>
-      </ul>
     </div>
   </section>
 
@@ -248,7 +236,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
           <article class="panel line">
             <h3>Graphic philosophy</h3>
             <p>Comics as a medium in which concepts are formulated, not only illustrated.</p>
-            <p class="see">See: “Comic Ideas” (2024); <cite>The Media of Thought</cite></p>
+            <p class="see">See: “Comic Ideas” (2024); <cite>Creating Concepts</cite></p>
           </article>
           <article class="panel line">
             <h3>Philosophy on screen</h3>
@@ -275,7 +263,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
     <div class="panel-body">
       <h3>Books</h3>
       <ol>
-        <li><span class="yr f">Acc.</span><span><cite>The Media of Thought: A Graphic Essay</cite>. London: Bloomsbury.</span></li>
+        <li><span class="yr f">Acc.</span><span><cite>Creating Concepts: A Graphic Essay</cite>. London: Bloomsbury.</span></li>
         <li><span class="yr">2024</span><span><cite>D1git4l-m3nte. Antropologia filosofica e umanità digitale</cite>. Milano: FrancoAngeli.</span></li>
         <li><span class="yr">2023</span><span><cite>Pensare la realtà nell’era digitale. Una prospettiva filosofica</cite>. Roma: Carocci.</span></li>
         <li><span class="yr">2020</span><span><cite>Ereditare</cite>. Milano: Meltemi.</span></li>
@@ -284,17 +272,16 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
       <h3>Forthcoming</h3>
       <ol>
         <li><span class="yr f">Forth.</span><span>“What If Your Next Paper Were a Web Video? Philosophical Discourse in the Digital Age.” <cite>Convergence: The International Journal of Research into New Media Technologies</cite>.</span></li>
-        <li><span class="yr f">Forth.</span><span>“What Can a Diagram Do? Understanding Diagrammatic Processes In/Beyond Deleuze’s Philosophy.” <cite>Nóema</cite> 17.</span></li>
         <li><span class="yr f">Forth.</span><span>“Is ‘Thinking in Images’ Easier Said than Done for Philosophers? The Ambiguous Case of Gilles Deleuze.” <cite>Word &amp; Image</cite>.</span></li>
         <li><span class="yr f">Forth.</span><span>“From Word to Gameplay: Video Game Transposition as a Laboratory for Philosophical Inquiry.” <cite>Filozofia</cite>.</span></li>
         <li><span class="yr f">Forth.</span><span>“The New Media of Philosophical Interpretation: Reconfiguring Hermeneutics in the Digital Age.” In A. Romele, D. Rodighiero and L. Pauldin (eds.), <cite>Routledge Handbook of Digital Hermeneutics</cite>. London–New York: Routledge.</span></li>
         <li><span class="yr f">Forth.</span><span>“Etica della conoscenza filosofica e nuovi media. Un incontro tra virtue epistemology e media philosophy.” In D. Bondioli, S. Bonicalzi and M. De Caro (eds.), <cite>Etica normativa</cite>. Napoli: Orthotes.</span></li>
         <li><span class="yr f">Forth.</span><span>“Il pensiero come seconda natura. Hegel e le scritture.” In G. Chiurazzi and P. Prunotto (eds.), <cite>Hegel: Arte e tecnica, tra prima e seconda natura</cite>. Napoli: Orthotes.</span></li>
-        <li><span class="yr f">Forth.</span><span>“Relazioni diminuite o aumentate? Sui due volti della virtualizzazione.” In C. Aiosa and C. Caltagirone (eds.), <cite>Tra tecnocrazia e transizioni digitali</cite>.</span></li>
       </ol>
 
       <h3>Journal articles</h3>
       <ol>
+        <li><span class="yr">2026</span><span>“What Can a Diagram Do? Understanding Diagrammatic Processes In/Beyond Deleuze’s Philosophy.” <cite>Nóema</cite> 17: 202–222.</span></li>
         <li><span class="yr">2026</span><span>“[Insert Prompt for Title Here]: Executive Writing and AI-Mediated Philosophy.” <cite>Human Affairs</cite> 36(4): 1–13.</span></li>
         <li><span class="yr">2026</span><span>“YouTube &amp; filosofia. Sui generi della video-scrittura filosofica.” <cite>Scenari</cite> 24: 66–90.</span></li>
         <li><span class="yr">2025</span><span>“Scrivere/pensare con ChatGPT. L’intelligenza artificiale generativa come tecnologia della mente.” <cite>Antonianum</cite> 100(4): 1139–1174.</span></li>
@@ -335,7 +322,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
         <div class="panel-body">
           <h3>GraPhil · New Habits in Mind: In Search of a Graphic Philosophy</h3>
           <p class="meta">2022–2025 · Next Generation EU · €150,000</p>
-          <p>What philosophy becomes when it is thought and written through comics and other visual forms. Developed with graphic artists and designers; its outputs include the graphic essay <cite>The Media of Thought</cite>, made with the International School of Comics, Turin.</p>
+          <p>What philosophy becomes when it is thought and written through comics and other visual forms. Developed with graphic artists and designers; its outputs include the graphic essay <cite>Creating Concepts</cite>, made with the International School of Comics, Turin.</p>
         </div>
       </article>
       <article class="panel">
