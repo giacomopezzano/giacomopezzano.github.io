@@ -1,0 +1,111 @@
+// Publications list for the website.
+// How to edit:
+//   ## Heading           starts a new group (Books, Forthcoming, ...)
+//   2024 | Text           one publication per line: year (or Forth., Acc.), a vertical bar, then the reference
+//   *Title*               words between asterisks appear in italics
+//   [text](https://...)   makes a link
+//   ~~text~~              strikes text through (e.g. Filosofia ~~dei~~ media)
+// Lines starting with // are ignored. Empty lines are ignored.
+
+
+## Books
+Acc. | *Creating Concepts: A Graphic Essay*. London: Bloomsbury.
+2024 | *D1git4l-m3nte. Antropologia filosofica e umanità digitale*. Milano: FrancoAngeli.
+2023 | *Pensare la realtà nell’era digitale. Una prospettiva filosofica*. Roma: Carocci.
+2022 | *Quattro minuti. Filosofia per i tempi che corrono*. Milano-Udine: Mimesis.
+2021 | *Ricostruire. Eventi che lasciano il segno*. Napoli: La Scuola di Pitagora.
+2020 | *Ereditare. Il filo rosso che unisce e separa le generazioni*. Milano: Meltemi.
+2019 | *Filosofia delle relazioni. Il mondo sub specie transformationis*. Genova: il melangolo. With Laura Candiotto.
+2019 | *Un mondo in trasformazione. La metafisica sintetica di Gilles Deleuze*. Verona: QuiEdit.
+2018 | *Pesci fuor d’acqua. Per un’antropologia critica degli immaginari sociali*. Pisa: ETS.
+2016 | *Ideare. Gilles Deleuze e la ricostruzione del platonismo*. Verona: QuiEdit.
+
+## Edited volumes
+2017 | *Attualità del possibile*. Milano-Udine: Mimesis. With Gaetano Chiurazzi.
+
+## Forthcoming
+Forth. | “What If Your Next Paper Were a Web Video? Philosophical Discourse in the Digital Age.” *Convergence: The International Journal of Research into New Media Technologies*.
+Forth. | “Is ‘Thinking in Images’ Easier Said than Done for Philosophers? The Ambiguous Case of Gilles Deleuze.” *Word & Image*.
+Forth. | “From Word to Gameplay: Video Game Transposition as a Laboratory for Philosophical Inquiry.” *Filozofia*.
+Forth. | “The New Media of Philosophical Interpretation: Reconfiguring Hermeneutics in the Digital Age.” In A. Romele, D. Rodighiero and L. Pauldin (eds.), *Routledge Handbook of Digital Hermeneutics*. London–New York: Routledge.
+Forth. | “Etica della conoscenza filosofica e nuovi media. Un incontro tra virtue epistemology e media philosophy.” In D. Bondioli, S. Bonicalzi and M. De Caro (eds.), *Etica normativa*. Napoli: Orthotes.
+Forth. | “Il pensiero come seconda natura. Hegel e le scritture.” In G. Chiurazzi and P. Prunotto (eds.), *Hegel: Arte e tecnica, tra prima e seconda natura*. Napoli: Orthotes.
+
+## Under review
+Review | *Parola/Immagine. I media del pensiero, dalla mano all’intelligenza artificiale generativa*. Book.
+Review | “Aesthetics as Everyday Knowledge: Multimodal Artifacts and the Inscription of Experience.”
+Review | “Critic, Artist, Designer: Revisiting the Word–Image Contest from a Multimodal Standpoint.”
+Review | “The Ghosts in the Text: Enslaved Scribes, Inhuman Co-Authors, and the Disclosure of AI-Assisted Writing.”
+Review | “Whether the Groom Leaves: Media Games and the Organization of Multimodal Practices.”
+Review | “Understanding Otherwise: Toward a Metaphilosophical Hermeneutics of the Digital.”
+Review | “Media Games: Parvus tractatus mediali-philosophicus.”
+Review | “Making Things, Giving Reasons: A Functional Account of Philosophical Artifacts.”
+Review | “Philosophical Virtues across Media: Medial Closed-Mindedness and Medial Judiciousness.”
+Review | “Thinking in the Margins: Authorial Peritexts in Literary Philosophical Fiction.” With Stefano Gualeni.
+Review | “PhilosophAIzing: AI Systems as Media of Philosophical Inquiry.” With Marco Pavanini.
+Review | “Verbocentrismo, iconocentrismo e multimodalismo. Per una tipologia dei rapporti tra parola e immagine.”
+Review | “FilosofIA. Le intelligenze artificiali come tecnologie della filosofia.” Book chapter. With Marco Pavanini.
+
+## Journal articles
+2026 | “What Can a Diagram Do? Understanding Diagrammatic Processes In/Beyond Deleuze’s Philosophy.” *Nóema* 17: 202–222.
+2026 | “[Insert Prompt for Title Here]: Executive Writing and AI-Mediated Philosophy.” *Human Affairs* 36(4): 1–13.
+2026 | “YouTube & filosofia. Sui generi della video-scrittura filosofica.” *Scenari* 24: 66–90.
+2025 | “Scrivere/pensare con ChatGPT. L’intelligenza artificiale generativa come tecnologia della mente.” *Antonianum* 100(4): 1139–1174.
+2025 | “How to Design Concepts: On the Media of Philosophy.” *Philosophy & Technology* 38(4): 141. With Marco Pavanini.
+2025 | “From Humans to Plants and Back Again: On the Implicit Philosophical Anthropology of the Plant Turn.” *Itinerari* 64(2): 223–243.
+2025 | “Philosophy & Media: A Conceptual Typology.” *Global Philosophy* 28(5): 1–27.
+2025 | “Understanding Philosophical Media: From Philosophy of Technology to ‘Technologies of Philosophy’.” *Philosophy & Technology* 38(3): 107. With Marco Pavanini.
+2025 | “Plato under Review: What Is Going Wrong in Academic Philosophical Writing.” *Humanities* 14(6): 116.
+2025 | “Playable Concepts? For a Critique of Videogame Reason.” *Open Philosophy* 8(1): 1–21.
+2024 | “Tra Uomo, umani e umanə. Per una difesa critica dell’antropologia filosofica.” *Scienza & Filosofia* 32: 213–231.
+2024 | “Comic Ideas: Reimagining Philosophical Practice in the Digital Age.” *I castelli di Yale* 12(2): 67–95.
+2024 | “The Medium is the (Discriminatory) Message: The Mediatic Epistemic Injustices of Philosophy.” *Philosophies* 9(6): 169.
+2024 | “How to Do Philosophy with Sci-Fi: A Case of Hybrid Textuality.” *Filosofia* 69: 251–266. With Stefano Gualeni.
+2024 | “Ways of Thinking: Towards a Pluralistic and Inclusive Understanding of Thinking Habitus.” *Aisthesis* 17(1): 111–131.
+2024 | “Organa della ragione. Il pensiero visuale tra nuovi media e vecchi abiti.” *Itinera* 27(1): 318–337.
+2024 | “Are We Done With (Wordy) Manifestos? Towards an Introverted Digital Humanism.” *Journal of Responsible Technology* 17.
+2024 | “The Concept of Property Between Technology, Anthropology and Ontology.” *Philosophy & Technology* 37(1): 11.
+2023 | “The Opacity of Critical Thinking’s Software: On the Problem of a Critique Through Technology.” *Trópos* 15(2): 68–90.
+2023 | “Concetto, pagina e schermo. Sull’esteriorizzazione della mente filosofica.” *Lo Sguardo* 36(1): 421–448.
+2023 | “Thinking Through Digital Technologies: Plato as Media Philosopher.” *Athena: Philosophical Studies* 18: 74–90.
+2023 | “Giochi mentali. Si può filosofare tramite i videogame?” *Philosophy Kitchen* 19: 131–146.
+2023 | “La filosofia al tempo dei nuovi media. Sini e la ‘ripratica’ della scrittura.” *Il Pensiero* 62(2): 197–214.
+2022 | “Il mito della parola scritta. Filosofia ~~dei~~ media.” *Lessico di etica pubblica* 13(1): 157–178.
+2022 | “Wittgenstein su YouTube. Filosofia ~~dei~~ nuovi media.” *Endoxa* 40(7): 79–84.
+2022 | “La realtà oltre ogni cosa. Ontologie realiste a confronto.” *Giornale di Metafisica* 2: 446–458.
+2021 | “Realtà in registrazione. Ontologia e riproducibilità tecnica della memoria.” *Mechane* 2: 65–80.
+2021 | “L’ontologia nell’epoca della riproducibilità tecnica del pensiero e della relazione.” *Mechane* 1: 55–74.
+2020 | “Tendenze a essere. Il disposizionalismo tra antropologia, ontologia e abeologia.” *Lo Sguardo* 31(2): 333–353.
+2020 | “Sulle possibili ‘corrispondenze’ tra linguaggio e ontologia. Sviluppi di un problema ermeneutico.” *Annuario filosofico* 36: 33–361.
+2020 | “ICT (Immaginario, Capitalismo, Tecnologia).” *Im@go. A Journal of the Social Imaginary* 17: 41–65.
+2020 | “‘I’ come isola, ‘I’ come informazione, ‘I’ come interazione. Gli arcipelaghi come segno della realtà.” *Lexia* 35–36: 125–140.
+2019 | “‘Immanenza’: una buzzword filosofica? Tra critica all’immanenza e critica immanente.” *Giornale Critico di Storia delle Idee* 2: 107–125.
+2019 | “Una specie sovraumana. Istituzioni e natura umana secondo Deleuze.” *Discipline filosofiche* 29(2): 181–205.
+2019 | “Pattern. Lo schema da Iperuranio al clouding.” *Philosophy Kitchen* 6(3): 83–99.
+2019 | “Italian Hacking ed eredità. La ragione costruzionista da Giambattista Vico a Luciano Floridi.” *Filosofia italiana* 14(2): 89–106.
+2018 | “Start-up. Innovation Philosophy.” *P.O.I. Rivista di indagine filosofica e di nuove pratiche della conoscenza* 2(1): 61–101.
+2018 | “Processi, non cose. Per una filosofia della tensegrità.” *Scienza & Filosofia* 19: 101–123.
+2018 | “I processi a catalogo. L’ontologia storica e le sue implicazioni.” *Trópos* 11(1): 211–239. With Gabriele Vissio.
+2018 | “Figli che generano i propri genitori? Analisi critica di ‘P. Sloterdijk, I figli impossibili della nuova era’.” *Lessico di etica pubblica* 9(2): 110–121.
+2017 | “Divenire. Piccolo lessico filosofico della trasformazione.” *Thaumazein* 4: 67–124.
+2017 | “Corrispondere senza somigliare. La trasformazione come problema filosofico.” *Philosophy Kitchen* 4(6): 23–37.
+2016 | “Tra normalità e anormalità. Deleuze e la norma come problema filosofico.” *Trópos* 9(1): 145–165.
+2016 | “Throw the Bathwater Out but Save the Baby: New Perspectives in Critical Theory.” *Polis. Journal of Political Science* 4(14): 91–109.
+2015 | “Interpretazione e trasformazione sociale. Sulla funzione della professione filosofica.” *Trópos* 8(1): 35–54.
+
+## Book chapters
+2024 | “Il sapere sotto nuove vesti. Il caso del fumetto.” In A. Bertinetto, L. Davico and P. Furia (eds.), *AbiTO. Abitudini estetiche e arte pubblica*, 126–136. Milano: FrancoAngeli. With Manuela Roccia.
+2022 | “Figli illegittimi. Modernità, novità e storia a partire da Blumenberg.” In E. Cicchini and G. Gisondi (eds.), *La modernità in questione*, 103–133. Napoli: La Scuola di Pitagora.
+2021 | “Régime scopique et régime synesthésique. La culture visuelle moderne et hypermoderne.” In G. Lingua and A. De Cesaris (eds.), *Technologies de la visibilité. De l’image ancienne à l’image hypermoderne*, 67–81. Milano: Mimésis International.
+2020 | “Un morto in discreta salute. Verso una nuova immagine dell’umano.” In C. Di Martino, R. Redaelli and M. Russo (eds.), *Trasformazioni del concetto di umanità*, 247–275. Roma: Inschibboleth.
+2020 | “Lo straniero tra noi e lo straniero dentro di noi. Le relazioni come problema antropologico-filosofico.” In N. Di Vita (ed.), *Hostis, hospes. Lo straniero e le ragioni del conflitto*, 273–299. Napoli: La Scuola di Pitagora.
+2019 | “C’è qualcosa ‘tra’ noi. Per un esercizio interculturale.” In A. Granata, G. Lingua and P. Monti (eds.), *Persone e culture che cambiano. Filosofia e pedagogia di fronte al pluralismo culturale*, 163–176. Torino: Celid.
+2017 | “Questione di etichette. Etica al mercato ed etica del mercato.” In L. Caselli and A. Bruzzone (eds.), *Economia ed etica*, 103–110. Milano-Udine: Mimesis.
+2017 | “La natura umana come problema. Sui presupposti dell’etica interculturale.” In G. Cunico and E. Colagrossi (eds.), *Etica interculturale e interreligiosa*, 75–84. Milano-Udine: Mimesis.
+2017 | “L’ora del possibile. Deleuze e la possibilità intra-fattuale.” In G. Chiurazzi and G. Pezzano (eds.), *Attualità del possibile*, 49–63. Milano-Udine: Mimesis.
+2017 | “Introduzione.” In G. Chiurazzi and G. Pezzano (eds.), *Attualità del possibile*, 7–10. Milano-Udine: Mimesis. With Gaetano Chiurazzi.
+2017 | “‘I open the problem, and I don’t know…’ What Is ‘Philosophical’ in P4C and in Philosophy?” In G. Lingua and R. Franzini Tibaldeo (eds.), *Philosophy and Community Practices*, 137–146. Frankfurt a.M.: Peter Lang.
+2016 | “Marxismo e natura umana.” In A. Monchietto (ed.), *Invito allo straniamento. II. Costanzo Preve marxiano*, 115–129. Pistoia: Petite Plaisance.
+2016 | “Introduzione. Non tutte le immagini vengono per nuocere.” In G. Lingua and S. Racca (eds.), *La cornice simbolica del legame sociale. Immagini, immaginari e società*, 7–28. Milano-Udine: Mimesis. With Graziano Lingua.
+2016 | “Convivere come se fosse reale. L’immaginario sociale come finzione.” In G. Lingua and S. Racca (eds.), *La cornice simbolica del legame sociale. Immagini, immaginari e società*, 141–161. Milano-Udine: Mimesis.
+2015 | “Variare il coefficiente di inevitabilità. Per una filosofia delle immagini del mondo.” In A. Tagliapietra and D. Fusaro (eds.), *Ringiovanire il mondo. Utopia e nostalgia del futuro*, 165–190. Saonara (PD): Il Prato. With Alessandro Monchietto.

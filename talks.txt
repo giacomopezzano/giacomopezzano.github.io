@@ -1,0 +1,33 @@
+// Talks list for the website.
+// How to edit:
+//   2026 | Text           one talk per line: year, a vertical bar, then the description
+//   *Title*               words between asterisks appear in italics
+//   [text](https://...)   makes a link
+//   ~~text~~              strikes text through
+//   ## Heading            optional: starts a new group
+// Lines starting with // are ignored. Empty lines are ignored.
+
+2026 | “Material Hermeneutics and Philosophical Media.” *Philosophy of Human-Technology Relations*, Delft University of Technology, The Hague.
+2026 | “Philosophy in the Making: Comics as Philosophical Artefacts.” PEA Seminar, University of Genoa.
+2026 | “Through the AI Looking-Glass: Reframing Philosophical Research as Mirror, Window, and Lens.” 5th TSHD Digital Humanities Symposium, Tilburg University.
+2026 | “Dalla parola al gameplay? Sulla trasposizione della filosofia.” *Pensare la traduzione, tradurre il pensiero*, University of Bari.
+2026 | “Pensare per immagini: il fumetto come strumento di ricerca.” *Disegnare il sapere. Fumetti, corpi e società oltre i confini disciplinari*, University of Bologna.
+2026 | “From Word to Gameplay? On the Transposition of Philosophy.” *Philosophy of Play and the Virtual*, Wuhan University.
+2026 | “FilosofIA: l’intelligenza artificiale come ‘filosofia sperimentale’.” *La filosofia della tecnica e della tecnologia italiana*, University of Turin and Polytechnic of Turin.
+2026 | “Does wrAIting Have a Future?” *Reading Flusser in the Time of Generative AI*, University of Padua.
+2025 | “Visibilità sociale e fumetto.” *Fumetto, fumetti. Filosofia, sociologia e semiotica a confronto*, University of Turin.
+2025 | “Etica della conoscenza filosofica e nuovi media. Un incontro tra virtue epistemology e media philosophy.” Annual SIFM Meeting, Roma Tre University, Rome.
+2025 | “Diagram.” *Il secolo deleuziano*, University of Milan.
+2025 | “Ontologia dell’IA.” *Robotica.Mente. Teorie e pratiche dell’Intelligenza Artificiale*, University of Salerno.
+2024 | “Comic Ideas: The Nonhuman Constitution of Philosophical Cognition.” *Engaging the Contemporary 2024 – Intersections: Human/Nonhuman Relations*, University of Malta and University of Turin, Turin. With Marco Pavanini.
+2024 | “From the Empirical Turn to the Mediatic Turn: Philosophizing through Screens?” 25th Annual Conference of the Society for Phenomenology and Media, Tallinn University. With Marco Pavanini.
+2024 | “Immagine & Pensiero. Da/oltre Deleuze.” *Deleuze: la vita dei concetti*, University of Milan.
+2023 | “Ciò di cui non si può parlare si può trasmettere altrimenti. Le trasformazioni della scrittura nell’era digitale.” *Ereditare 2. Semiotica della trasmissione*, University of Bologna and University of Palermo, Bologna.
+2023 | “Le nouveau visage de la philosophie. Philosophie ~~des~~ médias.” *Incarnation numérique. Visage, icône et sens à l’ère du métavers*, Collège des Bernardins, Paris.
+2023 | “A lezione dai fumetti. Un sapere sotto nuove vesti?” *AbiTo*, University of Turin.
+2023 | “From Streetcar to Tesla: The Opacity of Software and the Philosopher’s Distraction.” *Transparence et opacité dans la société numérique*, Collège International de Philosophie and University of Turin, Turin.
+2023 | “Against (Philosophical) Monogamy: Video Games as a Significant Other for Philosophy.” *Virtually Human: Philosophizing through Games and Virtual Worlds*, Molloy University, Rockville Centre, NY.
+2023 | “Pensieri fuori di testa, pensieri fuori dal testo. Filosofia ~~dei~~ media.” Scuola di filosofia Professor Challenger, Lecco.
+2022 | “Habits of Thought: Philosophical Expression and Visual Culture.” Humboldt-Kolleg *Aesthetic Habits*, University of Turin, Freie Universität Berlin and University of Warsaw, Turin.
+2022 | “The Limits of Our Realism(s): In Search for Natural ‘Things’.” *Limits in Nature: Can We Change Perspectives?*, UiT – The Arctic University of Norway, Tromsø.
+2021 | “Weak Thought Reloaded: A New Ontology for the Digital Age.” IV Meeting of the Society for Italian Philosophy, Rochester Institute of Technology, Rochester, NY.
