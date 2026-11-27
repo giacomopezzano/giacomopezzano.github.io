@@ -78,10 +78,15 @@ nav a:hover{background:var(--yellow)}
 
 /* speaking avatar */
 .speak{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:center}
-.speak.reverse{grid-template-columns:minmax(0,1fr) minmax(0,220px)}
+.speak.reverse{grid-template-columns:minmax(0,1fr) minmax(0,300px)}
 .speak.reverse .avatar{order:2}
 .avatar{border:var(--border);box-shadow:var(--shadow);background:var(--paper);line-height:0;overflow:hidden}
 .avatar img{width:100%;height:auto;display:block}
+.avatar{background-image:radial-gradient(color-mix(in srgb,var(--ink) 14%,transparent) 1.3px,transparent 1.5px);background-size:9px 9px}
+.bg-yellow{background-color:var(--yellow)}
+.bg-cyan{background-color:var(--cyan)}
+.bg-pale{background-color:color-mix(in srgb,var(--cyan) 30%,white)}
+.bg-pink{background-color:color-mix(in srgb,var(--magenta) 28%,white)}
 .balloon{
   position:relative;background:var(--paper);border:var(--border);border-radius:46px;
   padding:26px 32px;font-family:var(--letter);font-weight:700;font-size:1.25rem;line-height:1.35;
@@ -98,8 +103,8 @@ nav a:hover{background:var(--yellow)}
 .small-balloon{font-size:1.1rem;padding:18px 26px}
 
 /* about */
-.about .panel-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:32px;align-items:center}
-.about .avatar{transform:rotate(1.5deg)}
+.about .panel-body{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:32px;align-items:center}
+.about .avatar{transform:rotate(-1.5deg)}
 .about p{margin:0 0 1em;max-width:62ch}
 
 /* research */
@@ -131,7 +136,8 @@ nav a:hover{background:var(--yellow)}
 .projects p{margin:0}
 
 /* contact */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.contact{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.contact .avatar{transform:rotate(1.5deg)}
 .contact dl{margin:0;display:grid;gap:14px}
 .contact dt{font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;font-size:.85rem;color:var(--muted)}
 .contact dd{margin:0}
@@ -163,7 +169,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
   .balloon::after,.speak.reverse .balloon::after{left:49px;right:auto;top:-21px;width:26px;height:26px;clip-path:polygon(0 0,100% 100%,40% 100%);transform:none}
   .grid,.projects,.contact{grid-template-columns:1fr}
   .about .panel-body{grid-template-columns:1fr}
-  .about .avatar{max-width:220px;justify-self:center}
+  .about .avatar,.contact .avatar{max-width:220px;justify-self:center}
   .pubs li{grid-template-columns:1fr;gap:2px}
   .yr{text-align:left}
   .yr.f{justify-self:start}
@@ -195,8 +201,8 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
     </nav>
   </header>
 
-  <section class="speak" aria-label="Introduction">
-    <div class="avatar"><img src="img/avatar-a.svg" alt="Cartoon portrait of Giacomo Pezzano in a white shirt with palm-leaf print" width="400" height="500"></div>
+  <section class="speak reverse" aria-label="Introduction">
+    <div class="avatar bg-yellow"><img src="ritratto-tre-quarti.webp" alt="Illustrated portrait of Giacomo Pezzano in a white shirt with palm-leaf print" width="960" height="960"></div>
     <div class="balloon">
       <p>Hi, I'm Giacomo!</p>
       <p>I'm a philosopher. I study how media shape the way we think, and what happens to philosophy when it is done with <em>images, comics, video, games</em> and <em>AI</em>, not only with written words.</p>
@@ -206,18 +212,18 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
   <section id="about" class="panel about">
     <span class="caption">About</span>
     <div class="panel-body">
+      <div class="avatar bg-pale"><img src="ritratto-frontale.webp" alt="Illustrated portrait of Giacomo Pezzano, facing forward" width="960" height="960"></div>
       <div>
         <p>Giacomo Pezzano is Senior Assistant Professor of Theoretical Philosophy at the Department of Philosophy and Education Sciences of the University of Turin.</p>
         <p>He works on media philosophy and philosophy of technology, with a particular interest in how multimodal media reshape cognitive practices and interpretive frameworks, inside and outside academic philosophy. He has written on visual thinking in comics, videos and video games, on the media of philosophy, and on AI-mediated writing.</p>
         <p>He has been principal investigator of two research projects on multimodal philosophical practices, carried out with graphic artists and designers. His first graphic essay, the philosophical comic <cite>Creating Concepts</cite>, has been accepted by Bloomsbury.</p>
       </div>
-      <div class="avatar"><img src="img/avatar-c.svg" alt="Cartoon portrait of Giacomo Pezzano in red light" width="400" height="500"></div>
     </div>
   </section>
 
   <section id="research" style="display:grid;gap:28px" aria-label="Research">
     <div class="speak reverse">
-      <div class="avatar"><img src="img/avatar-b.svg" alt="Cartoon of Giacomo Pezzano laughing while wearing a cardboard VR viewer" width="400" height="500"></div>
+      <div class="avatar bg-cyan"><img src="ritratto-visore.webp" alt="Illustration of Giacomo Pezzano laughing in a cardboard VR viewer while reading Plato's Republic" width="960" height="960"></div>
       <div class="balloon small-balloon">
         <p>Here is what I'm working on. Some of it on paper, some of it in panels, some of it on screen!</p>
       </div>
@@ -357,6 +363,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
   <section id="contact" class="panel">
     <span class="caption">Contact</span>
     <div class="panel-body contact">
+      <div class="avatar bg-pink"><img src="ritratto-fumetto.webp" alt="Comic-style portrait of Giacomo Pezzano" width="960" height="960"></div>
       <dl>
         <div><dt>Email</dt><dd><a href="mailto:giacomo.pezzano@unito.it">giacomo.pezzano@unito.it</a></dd></div>
         <div><dt>Address</dt><dd>Department of Philosophy and Education Sciences<br>University of Turin<br>Via Sant’Ottavio 20, 10124 Torino, Italy</dd></div>
@@ -370,7 +377,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
   </section>
 
   <footer>
-    <span>© 2026 Giacomo Pezzano · Cartoon portraits drawn in SVG</span>
+    <span>© 2026 Giacomo Pezzano</span>
     <span class="reg" aria-hidden="true"><i style="background:var(--cyan)"></i><i style="background:var(--magenta)"></i><i style="background:var(--yellow)"></i><i style="background:var(--ink)"></i></span>
   </footer>
 
