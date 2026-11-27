@@ -98,7 +98,8 @@ nav a:hover{background:var(--yellow)}
 .small-balloon{font-size:1.1rem;padding:18px 26px}
 
 /* about */
-.about .panel-body{display:block}
+.about .panel-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:32px;align-items:center}
+.about .avatar{transform:rotate(1.5deg)}
 .about p{margin:0 0 1em;max-width:62ch}
 
 /* research */
@@ -161,6 +162,8 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
   .balloon::before,.speak.reverse .balloon::before{left:44px;right:auto;top:-30px;width:34px;height:32px;clip-path:polygon(0 0,100% 100%,40% 100%);transform:none}
   .balloon::after,.speak.reverse .balloon::after{left:49px;right:auto;top:-21px;width:26px;height:26px;clip-path:polygon(0 0,100% 100%,40% 100%);transform:none}
   .grid,.projects,.contact{grid-template-columns:1fr}
+  .about .panel-body{grid-template-columns:1fr}
+  .about .avatar{max-width:220px;justify-self:center}
   .pubs li{grid-template-columns:1fr;gap:2px}
   .yr{text-align:left}
   .yr.f{justify-self:start}
@@ -208,6 +211,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;a
         <p>He works on media philosophy and philosophy of technology, with a particular interest in how multimodal media reshape cognitive practices and interpretive frameworks, inside and outside academic philosophy. He has written on visual thinking in comics, videos and video games, on the media of philosophy, and on AI-mediated writing.</p>
         <p>He has been principal investigator of two research projects on multimodal philosophical practices, carried out with graphic artists and designers. His first graphic essay, the philosophical comic <cite>Creating Concepts</cite>, has been accepted by Bloomsbury.</p>
       </div>
+      <div class="avatar"><img src="img/avatar-c.svg" alt="Cartoon portrait of Giacomo Pezzano in red light" width="400" height="500"></div>
     </div>
   </section>
 
