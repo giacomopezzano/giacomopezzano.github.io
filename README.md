@@ -2,5 +2,5 @@
 
 Personal academic website, published with GitHub Pages.
 
-- `index.html`: the whole page (text and style)
+- `index.html`: the whole site (text, style and section switching)
 - `ritratto-*.webp`: portraits
