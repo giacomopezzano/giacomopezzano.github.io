@@ -24,7 +24,6 @@ Acc. | *Creating Concepts: A Graphic Essay*. London: Bloomsbury.
 2017 | *Attualità del possibile*. Milano-Udine: Mimesis. With Gaetano Chiurazzi.
 
 ## Forthcoming
-Forth. | “What If Your Next Paper Were a Web Video? Philosophical Discourse in the Digital Age.” *Convergence: The International Journal of Research into New Media Technologies*.
 Forth. | “Is ‘Thinking in Images’ Easier Said than Done for Philosophers? The Ambiguous Case of Gilles Deleuze.” *Word & Image*.
 Forth. | “From Word to Gameplay: Video Game Transposition as a Laboratory for Philosophical Inquiry.” *Filozofia*.
 Forth. | “The New Media of Philosophical Interpretation: Reconfiguring Hermeneutics in the Digital Age.” In A. Romele, D. Rodighiero and L. Pauldin (eds.), *Routledge Handbook of Digital Hermeneutics*. London–New York: Routledge.
@@ -32,6 +31,7 @@ Forth. | “Etica della conoscenza filosofica e nuovi media. Un incontro tra vir
 Forth. | “Il pensiero come seconda natura. Hegel e le scritture.” In G. Chiurazzi and P. Prunotto (eds.), *Hegel: Arte e tecnica, tra prima e seconda natura*. Napoli: Orthotes.
 
 ## Under review
+Review | “Clash of Champions: Rossi, Márquez and the Ethics of Kingmaking in Elite Sport.”
 Review | *Parola/Immagine. I media del pensiero, dalla mano all’intelligenza artificiale generativa*. Book.
 Review | “Aesthetics as Everyday Knowledge: Multimodal Artifacts and the Inscription of Experience.”
 Review | “Critic, Artist, Designer: Revisiting the Word–Image Contest from a Multimodal Standpoint.”
@@ -47,6 +47,7 @@ Review | “Verbocentrismo, iconocentrismo e multimodalismo. Per una tipologia d
 Review | “FilosofIA. Le intelligenze artificiali come tecnologie della filosofia.” Book chapter. With Marco Pavanini.
 
 ## Journal articles
+2026 | “What If Your Next Paper Were a Web Video? Philosophical Discourse in the Digital Age.” *Convergence: The International Journal of Research into New Media Technologies* 0(0): 1–19.
 2026 | “What Can a Diagram Do? Understanding Diagrammatic Processes In/Beyond Deleuze’s Philosophy.” *Nóema* 17: 202–222.
 2026 | “[Insert Prompt for Title Here]: Executive Writing and AI-Mediated Philosophy.” *Human Affairs* 36(4): 1–13.
 2026 | “YouTube & filosofia. Sui generi della video-scrittura filosofica.” *Scenari* 24: 66–90.
